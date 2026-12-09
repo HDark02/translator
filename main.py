@@ -1,8 +1,6 @@
 from kivy.lang import Builder
 from kivymd.app import MDApp
 from kivy.core.window import Window
-Window.keyboard_anim_args ={'d': .2, 't': 'in_out_expo'}
-Window.softinput_mode = "below_target"
 from kivymd.toast.kivytoast.kivytoast import toast
 import translate
 import os
@@ -12,6 +10,8 @@ from kivymd.toast.kivytoast.kivytoast import toast
 # Vérifier si le système est Windowse
 import os
 import platform
+Window.keyboard_anim_args ={'d': .2, 't': 'in_out_expo'}
+Window.softinput_mode = "below_target"
 from threading import Thread
 # IMPORTANT : avant tout import Kivy
 if platform.system() == "Windows":
