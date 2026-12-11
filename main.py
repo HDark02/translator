@@ -8,11 +8,8 @@ import platform
 from kivy.core.clipboard import Clipboard
 from kivymd.toast.kivytoast.kivytoast import toast
 # Vérifier si le système est Windowse
-import os
-import platform
 Window.keyboard_anim_args ={'d': .2, 't': 'in_out_expo'}
 Window.softinput_mode = "below_target"
-from threading import Thread
 # IMPORTANT : avant tout import Kivy
 if platform.system() == "Windows":
     os.environ["KIVY_GL_BACKEND"] = "angle_sdl2"
